@@ -197,18 +197,16 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--dim);fon
 
   <footer>© <span id="yr">2026</span> Glowwave FM · part of the <a href="https://glownetwork.net/">Glow Network</a></footer>
 </div>
-<noscript><p style="text-align:center;padding:1rem">GlowWave FM needs JavaScript for its player.</p></noscript>
+<noscript><p style="text-align:center;padding:1rem">GlowWave FM needs JavaScript for this player version.</p></noscript>
 
 <script>
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
   const PRIMARY = 'https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1';
-  const BACKUP = ['https://cdn.woodpecker-becrux.ts.net', '/stream'].join('');
+  const BACKUP = ['https://cdn.woodpecker-becrux.ts.net', '/backup'].join('');
   const LOGO = 'https://glownetwork.net/the-glow-network.png';
-  // Phone notification / lock screen artwork.
-  // true  = live equalizer picture that moves while playing
-  // false = just your logo (most stable)
+
   const LIVE_ARTWORK = true;
   const STATIC_ART = [96, 128, 192, 256, 384, 512].map(s => ({ src: LOGO, sizes: s + 'x' + s, type: 'image/png' }));
 
