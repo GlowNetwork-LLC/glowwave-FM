@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Glowwave FM – Free Online Radio, Live 24/7</title>
-<meta name="description" content="Listen to Glowwave FM live, 24/7. A free online radio station from the Glow Network with a live audio visualizer. Press play and stay in the glow.">
-<meta name="keywords" content="Glowwave FM, online radio, live radio, internet radio station, free radio stream, Brainport, Eindhoven Glow Network">
+<title>GlowWave FM – Free Online Radio, Live 24/7</title>
+<meta name="description" content="Listen to GlowWave FM live, 24/7. A free online radio station from the Glow Network with a live audio visualizer. Press play and stay in the glow.">
+<meta name="keywords" content="GlowWave FM, online radio, live radio, internet radio station, free radio stream, Brainport, Eindhoven Glow Network">
 <meta name="author" content="Glow Network">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#06202b">
@@ -195,7 +195,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--dim);fon
     </section>
   </main>
 
-  <footer>© <span id="yr">2026</span> Glowwave FM · part of the <a href="https://glownetwork.net/">Glow Network</a></footer>
+  <footer>© <span id="yr">2026</span> Glowwave FM · part of the <a href="https://glownetwork.net/">Glow Network // GlowLLC</a></footer>
 </div>
 <noscript><p style="text-align:center;padding:1rem">GlowWave FM needs JavaScript for this player version.</p></noscript>
 
@@ -204,7 +204,9 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--dim);fon
   'use strict';
   const $ = id => document.getElementById(id);
   const PRIMARY = 'https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1';
-  const BACKUP = ['https://cdn.woodpecker-becrux.ts.net', '/backup'].join('');
+  const BACKUP = ['https://cdn.woodpecker-becrux.ts.net', '/stream'].join('');
+  const FALLBACK = ['https://cdn.woodpecker-becrux.ts.net', '/backup'].join('');
+  const PRIMARY = 'https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1';
   const LOGO = 'https://glownetwork.net/the-glow-network.png';
 
   const LIVE_ARTWORK = true;
